@@ -1,8 +1,4 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace Lab2.Exercises.Sav4
 {
@@ -14,13 +10,16 @@ namespace Lab2.Exercises.Sav4
         public int Price { get; set; }
         public string PhoneNumber { get; set; }
 
-        public House (int apartmentNumber, float apartmentSize, int roomsNum, int price, string phoneNumber)
+        public int HouseIndex => (ApartmentNumber - 1) / 27 + 1;       // 27 apartments per house
+        public int Floor => ((ApartmentNumber - 1) % 27) / 3 + 1;      // 3 apartments per floor
+        public House(int apartmentNumber, float apartmentSize, int roomsNum, int price, string phoneNumber)
         {
-            this.ApartmentNumber = apartmentNumber;
-            this.ApartmentSize = apartmentSize;
-            this.RoomsNum = roomsNum;
-            this.Price = price;
-            this.PhoneNumber = phoneNumber;
+            ApartmentNumber = apartmentNumber;
+            ApartmentSize = apartmentSize;
+            RoomsNum = roomsNum;
+            Price = price;
+            PhoneNumber = phoneNumber;
         }
+
     }
 }

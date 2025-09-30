@@ -11,13 +11,13 @@ namespace Lab2.Exercises.Sav4
         public static void PrintHouses(HouseRegister register)
         {
             Console.WriteLine(new string('-', 74));
-            Console.WriteLine("| {0,15} | {1,10} | {2,8} | {3,10} | {4,15} |",
-           "Apartment Nr.", "Size (m²)", "Rooms", "Price (€)", "Phone Nr.");
+            Console.WriteLine("| {0,10} | {1,14} | {2,9} | {3,10} | {4,15} |",
+            "Butas", "Buto dydis(m2)", "Kambariai", "Kaina", "Telefono nr.");
             Console.WriteLine(new string('-', 74));
             for(int i = 0; i < register.HousesCount(); i++)
             {
                 House house = register.GetHouseByIndex(i);
-                Console.WriteLine("| {0,15} | {1,10} | {2,8} | {3,10} | {4,15} |",
+                Console.WriteLine("| {0,10} | {1,14} | {2,9} | {3,10} | {4,15} |",
                 house.ApartmentNumber, house.ApartmentSize, house.RoomsNum, house.Price, house.PhoneNumber);
             }
             Console.WriteLine(new string('-', 74));

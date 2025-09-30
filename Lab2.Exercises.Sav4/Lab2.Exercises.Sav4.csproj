@@ -45,6 +45,7 @@
   <ItemGroup>
     <Compile Include="AffHouse.cs" />
     <Compile Include="House.cs" />
+    <Compile Include="HouseFiltered.cs" />
     <Compile Include="HouseRegister.cs" />
     <Compile Include="InOutUtils.cs" />
     <Compile Include="Program.cs" />

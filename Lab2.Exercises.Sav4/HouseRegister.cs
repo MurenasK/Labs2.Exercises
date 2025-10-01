@@ -57,7 +57,7 @@ namespace Lab2.Exercises.Sav4
             {
                 string[] Values = line.Split(';');
                 int apartmentNumber = int.Parse(Values[0]);
-                float apartmentSize = float.Parse(Values[1].Replace(',', '.'));
+                float apartmentSize = float.Parse(Values[1]);
                 int roomsNum = int.Parse(Values[2]);
                 int price = int.Parse(Values[3]);
                 string phoneNumber = Values[4];

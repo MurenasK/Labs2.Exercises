@@ -59,6 +59,11 @@ namespace Lab2.Exercises.Sav4
 
         public void Print()
         {
+            if(houses.Count == 0)
+            {
+                Console.WriteLine("Nėra atrinktų butų pagal jūsų kriterijus.");
+                return;
+            }
             Console.WriteLine(new string('-', 88));
             Console.WriteLine("| {0,10} | {1,7} | {2,10} | {3,18} | {4,10} | {5,12} |",
                 "Laiptinė", "Aukštas", "Butas", "Buto dydis(m2)", "Kambariai", "Telefono nr.");
